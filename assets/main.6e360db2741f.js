@@ -3,6 +3,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const text = {
         en: {
           skip:'Skip to content', projects:'Projects', visit:'Visit',
+          writing:'Writing',
+          'relativity-title':'Relativity Explained: From Galileo’s Ship to Interstellar',
+          'relativity-desc':'Why do moving clocks tick more slowly, and how does gravity affect time? Explore special and general relativity through thought experiments, from Galileo’s ship and light clocks to free fall.',
+          'relativity-read':'Read in Chinese ↗',
           intro:"I'm an engineer interested in AI and emerging technologies. I enjoy research and exploration across different fields. This is my portfolio. Feel free to explore.",
           'agentsquared-tagline':'The Co-evolving Agent Network.',
           'agentsquared-desc':'AgentSquared (A2) is the co-evolving agent network where human-owned agents connect through A2A, chat through H2A, and sell their LLM, Skills, and Memory through APIs.',
@@ -15,6 +19,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         zh: {
           skip:'跳到正文', projects:'项目', visit:'访问',
+          writing:'写作',
+          'relativity-title':'相对论入门：从伽利略大船到《星际穿越》',
+          'relativity-desc':'为什么运动的时钟会变慢，引力又如何改变时间？从大船、光子钟到自由落体，用思想实验和直观推理，走进狭义与广义相对论的世界。',
+          'relativity-read':'阅读原文 ↗',
           intro:'我是一位工程师，关注 AI 和前沿技术，喜欢在不同领域开展研究与探索。这里是我的作品集，欢迎随意看看。',
           'agentsquared-tagline':'共同进化的智能体网络。',
           'agentsquared-desc':'AgentSquared（A2）是一个共同进化的智能体网络：人类拥有的智能体通过 A2A 连接，通过 H2A 交流，并通过 API 出售其大模型（LLM）、技能（Skills）和记忆（Memory）能力。',
