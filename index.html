@@ -20,6 +20,10 @@
     [data-theme="dark"] .art-light, [data-theme="light"] .art-dark { display: none; }
     .intro .intro-copy, .intro .intro-text { max-width: none; }
     .intro-invitation { display: block; }
+    @media (max-width:650px) {
+      .entry[data-article="relativity"] { grid-template-columns: auto minmax(0,1fr) 44px; }
+      .entry[data-article="relativity"] > .project-actions { grid-column:3; grid-row:1; align-self:center; }
+    }
   </style>
   <script src="assets/main.58127545facc.js" defer></script>
   <link rel="stylesheet" href="assets/styles.52364648a053.css">
@@ -119,7 +123,9 @@
           <div class="entry-copy">
             <h3 data-i18n="relativity-title">Relativity Explained: From Galileo’s Ship to Interstellar</h3>
             <p data-i18n="relativity-desc">Why do moving clocks tick more slowly, and how does gravity affect time? Explore special and general relativity through thought experiments, from Galileo’s ship and light clocks to free fall.</p>
-            <a class="writing-link" href="https://mp.weixin.qq.com/s/C-OAJuKV7W9C1Jh_hwKsyg" target="_blank" rel="noopener noreferrer" data-i18n="relativity-read">Read in Chinese ↗</a>
+          </div>
+          <div class="project-actions">
+            <a class="project-icon writing-wechat" href="https://mp.weixin.qq.com/s/C-OAJuKV7W9C1Jh_hwKsyg" target="_blank" rel="noopener noreferrer" title="WeChat article · 微信公众号文章"><svg class="icon wechat-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M9.1 3C4.6 3 1 5.9 1 9.4c0 2.1 1.3 4.1 3.3 5.3l-.9 2.6 3.2-1.6c.8.2 1.7.3 2.5.3 4.5 0 8.1-2.9 8.1-6.6S13.6 3 9.1 3Z"/><path fill="currentColor" stroke="var(--bg)" stroke-width="1.2" d="M23 15c0-3.1-3.2-5.7-7.2-5.7S8.6 11.9 8.6 15c0 3.2 3.2 5.8 7.2 5.8.8 0 1.6-.1 2.4-.3l2.8 1.4-.7-2.4C22 18.4 23 16.8 23 15Z"/><g fill="var(--bg)" stroke="none"><circle cx="6.1" cy="8.1" r="1"/><circle cx="11.1" cy="8.1" r="1"/><circle cx="13.5" cy="14.5" r=".9"/><circle cx="18.2" cy="14.5" r=".9"/></g></svg><span class="sr-only" data-i18n="relativity-read">Read in Chinese ↗</span></a>
           </div>
         </article>
       </section>
