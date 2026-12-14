@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "https://skiyo.me/",
+      "statusCode": 301
+    },
+    {
+      "source": "$wwwhost",
+      "destination": "$host",
+      "statusCode": 301
+    }
+  ]
+}

@@ -24,15 +24,12 @@ Open `http://127.0.0.1:8000/`.
 
 ## Updates and deployment
 
-GitHub Pages uses the existing `main` branch, repository root publishing source.
-Pushing a change to `main` triggers the existing Pages build and deployment.
-Keep the custom domain and HTTPS settings in GitHub Pages unchanged.
+Production at `https://skiyo.me/` is deployed by EdgeOne Pages from the repository root on `main`. `edgeone.json` defines the canonical redirects. Custom-domain bindings and TLS certificates are managed in EdgeOne Pages.
 
 Asset filenames include the first 12 hexadecimal characters of their SHA-256
 content hash. When an asset changes, rename it with its new hash and update its
 reference in `index.html`. The changed URL lets browsers and the CDN fetch the
-new resource. GitHub Pages controls its CDN response headers; this repository
-does not configure arbitrary `Cache-Control` headers.
+new resource. Cache response headers are controlled by the hosting platform.
 
 Local `preview-v*/` directories, browser screenshots and verification records
 are not part of the released site. Stage release files explicitly.
@@ -58,7 +55,7 @@ backdrop, and no separate QR preload; the image is eagerly requested once.
 ## Public identity
 
 Use Skiyo in public-facing copy, @Skiyo for the visible page heading, and
-@Skiyo’s Portfolio for the browser tab and social share titles. Published
+@Skiyo’s Portfolio ｜ AI Projects, Writing & Research for the browser tab and social share titles. Published
 files should not include private contact details, location or identifying
 details about family members. The approved artwork credit may say “my son”
 without a name or other personal details.
